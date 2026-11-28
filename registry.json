@@ -1664,7 +1664,7 @@
   {
     "id": "piphi-network-tesla-ev",
     "name": "PiPhi Network Tesla EV",
-    "version": "0.2.3",
+    "version": "0.3.0",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "moderate",
@@ -1742,13 +1742,13 @@
       "windows",
       "macos"
     ],
-    "image": "piphinetwork/tesla-ev:0.2.3",
-    "ref": "v0.2.3",
+    "image": "ghcr.io/piphi-io/tesla-ev:0.3.0",
+    "ref": "apps/piphi-network-tesla-ev/v0.3.0",
     "icon_url": "https://raw.githubusercontent.com/PiPhi-io/piphi-nework-registry/main/icons/placeholder.svg",
     "owner": "PiPhi-io",
-    "repo_name": "piphi_network_tesla_ev",
-    "repo_url": "https://github.com/PiPhi-io/piphi_network_tesla_ev",
-    "manifest_path": "src/manifest.json",
+    "repo_name": "piphi-apps",
+    "repo_url": "https://github.com/PiPhi-io/piphi-apps",
+    "manifest_path": "apps/integrations/piphi-network-tesla-ev/src/manifest.json",
     "tags": [
       "tesla",
       "ev",
@@ -1764,7 +1764,8 @@
     },
     "onboarding": {
       "mode": "account"
-    }
+    },
+    "image_digest": "sha256:a16270678f359d52ab35964f2a4c8379d08fe01cd3eb3e77dd824aee897e148e"
   },
   {
     "id": "piphi-network-kaiterra-api",
