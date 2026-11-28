@@ -2236,7 +2236,7 @@
   {
     "id": "piphi-network-tuya",
     "name": "PiPhi Network Tuya",
-    "version": "0.1.4",
+    "version": "0.2.0",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "moderate",
@@ -2314,12 +2314,12 @@
     "platforms": [
       "linux"
     ],
-    "image": "docker.io/piphinetwork/piphi-network-tuya:0.1.4",
+    "image": "ghcr.io/piphi-io/piphi-network-tuya:0.2.0",
     "icon_url": "https://raw.githubusercontent.com/PiPhi-io/piphi-nework-registry/main/icons/tuya.svg",
     "owner": "PiPhi-io",
-    "repo_name": "piphi_network_tuya",
-    "repo_url": "https://github.com/PiPhi-io/piphi_network_tuya",
-    "manifest_path": "src/manifest.json",
+    "repo_name": "piphi-apps",
+    "repo_url": "https://github.com/PiPhi-io/piphi-apps",
+    "manifest_path": "apps/integrations/piphi-network-tuya/src/manifest.json",
     "tags": [
       "tuya",
       "smart-home",
@@ -2334,10 +2334,11 @@
       "name": "PiPhi Integrations Team",
       "website": "https://github.com/PiPhi-io"
     },
-    "ref": "v0.1.4",
+    "ref": "apps/piphi-network-tuya/v0.2.0",
     "onboarding": {
       "mode": "discovery"
-    }
+    },
+    "image_digest": "sha256:dcdf37b0312d896f1161b5fc0e8ecb9c9aa8929e16ee27fc90ec1d732e155a4f"
   },
   {
     "id": "piphi-network-solaredge",
