@@ -6847,7 +6847,7 @@
   {
     "id": "piphi-network-met-no",
     "name": "MET Norway Locationforecast",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "moderate",
@@ -6859,7 +6859,7 @@
     "owner": "PiPhi-io",
     "repo_name": "piphi-apps",
     "repo_url": "https://github.com/PiPhi-io/piphi-apps",
-    "ref": "apps/piphi-network-met-no/v0.1.0",
+    "ref": "apps/piphi-network-met-no/v0.1.1",
     "manifest_path": "apps/integrations/piphi-network-met-no/manifest.json",
     "runtime_requirements": [
       "internet_access",
@@ -6938,8 +6938,8 @@
       "port_binding": "core_allocated",
       "port_env": "PORT"
     },
-    "image": "ghcr.io/piphi-io/piphi-network-met-no:0.1.0",
-    "image_digest": "sha256:5e55303210a4881ef16942937395cc51fe9c4c8eeb8cee0aac3b85ae1e19fc3d"
+    "image": "ghcr.io/piphi-io/piphi-network-met-no:0.1.1",
+    "image_digest": "sha256:9ac2e813535dd0fa64bd16a8956db3c34cc88d3490b29eba005552deee83f8b2"
   },
   {
     "id": "piphi-network-ipp",
