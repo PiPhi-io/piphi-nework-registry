@@ -7050,7 +7050,7 @@
   {
     "id": "piphi-network-shelly",
     "name": "Shelly Gen2+",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "low",
@@ -7062,7 +7062,7 @@
     "owner": "PiPhi-io",
     "repo_name": "piphi-apps",
     "repo_url": "https://github.com/PiPhi-io/piphi-apps",
-    "ref": "apps/piphi-network-shelly/v0.1.1",
+    "ref": "apps/piphi-network-shelly/v0.1.2",
     "manifest_path": "apps/integrations/piphi-network-shelly/manifest.json",
     "runtime_requirements": [],
     "maintainer": {
@@ -7149,7 +7149,7 @@
       "port_binding": "core_allocated",
       "port_env": "PORT"
     },
-    "image": "ghcr.io/piphi-io/piphi-network-shelly:0.1.1",
-    "image_digest": "sha256:73fd691d54891f53552df75d73d699b1c017f3f93160be62aba4063845c3059f"
+    "image": "ghcr.io/piphi-io/piphi-network-shelly:0.1.2",
+    "image_digest": "sha256:6d9031acd9995358b8b773d8687f90ee490b2739b4e13e60a3ec4ed62ec7c14d"
   }
 ]
