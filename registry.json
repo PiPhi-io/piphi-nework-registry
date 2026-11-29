@@ -6734,5 +6734,114 @@
     },
     "image": "ghcr.io/piphi-io/piphi-network-wled:0.1.0",
     "image_digest": "sha256:081fd98cc56fe38473433826ad16a177e859d48936a77b14c7de75c81485b17a"
+  },
+  {
+    "id": "piphi-network-nut",
+    "name": "Network UPS Tools",
+    "version": "0.1.1",
+    "type": "integration",
+    "trust_level": "official",
+    "risk_level": "moderate",
+    "description": "Read-only local monitoring of one or more UPSes exposed by an existing NUT upsd server.",
+    "rewardable": false,
+    "platforms": [
+      "linux"
+    ],
+    "owner": "PiPhi-io",
+    "repo_name": "piphi-apps",
+    "repo_url": "https://github.com/PiPhi-io/piphi-apps",
+    "ref": "apps/piphi-network-nut/v0.1.1",
+    "manifest_path": "apps/integrations/piphi-network-nut/manifest.json",
+    "runtime_requirements": [
+      "local_network_access",
+      "secrets_or_api_tokens",
+      "persistent_app_data"
+    ],
+    "maintainer": {
+      "name": "PiPhi Integrations Team",
+      "website": "https://github.com/PiPhi-io"
+    },
+    "marketplace": {
+      "metadata_version": 2,
+      "brand_domain": "networkupstools.org",
+      "display_name": "Network UPS Tools",
+      "summary": "Monitor UPS status from an existing local NUT server without controlling it.",
+      "category": "energy",
+      "device_types": [
+        "ups"
+      ],
+      "protocols": [
+        "nut_upsd"
+      ],
+      "regions": [
+        "WW"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_methods": [
+        "direct"
+      ],
+      "connectivity": "local",
+      "offline_support": "partial",
+      "publisher": {
+        "name": "PiPhi Integrations Team",
+        "website_url": "https://github.com/PiPhi-io",
+        "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
+        "security_contact": "support@piphi.io"
+      },
+      "access": [
+        {
+          "id": "local_network",
+          "label": "Local network",
+          "reason": "Connects only to the configured private/local upsd endpoint.",
+          "required": true
+        },
+        {
+          "id": "credentials",
+          "label": "Optional read-only credentials",
+          "reason": "Authenticates after verified STARTTLS when the server requires read access credentials.",
+          "required": false
+        },
+        {
+          "id": "persistent_data",
+          "label": "Persistent app data",
+          "reason": "Restores transition baselines and stale last-good readings after restart.",
+          "required": true
+        }
+      ],
+      "compatibility": [
+        {
+          "brand": "Network UPS Tools",
+          "model": "upsd protocol 1.1-1.3 compatible servers",
+          "regions": [
+            "WW"
+          ]
+        }
+      ],
+      "documentation_url": "https://github.com/PiPhi-io/piphi-apps/tree/main/apps/integrations/piphi-network-nut",
+      "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
+      "changelog_url": "https://github.com/PiPhi-io/piphi-apps/releases",
+      "quality_tier": "unrated",
+      "governance": {
+        "schema_version": 1,
+        "publication_status": "draft",
+        "rollout_percent": 0,
+        "lifecycle_status": "active",
+        "qualification": {
+          "status": "unverified"
+        }
+      }
+    },
+    "onboarding": {
+      "mode": "manual"
+    },
+    "runtime_contract": {
+      "version": 1,
+      "port_binding": "core_allocated",
+      "port_env": "PORT"
+    },
+    "image": "ghcr.io/piphi-io/piphi-network-nut:0.1.1",
+    "image_digest": "sha256:a891bd2eb5306fd6082375d8865c68db1ccc04da9845c0d4cf9e8f07a13ae688"
   }
 ]
