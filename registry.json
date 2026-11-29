@@ -5116,7 +5116,7 @@
   {
     "id": "piphi-network-reolink",
     "name": "Reolink cameras",
-    "version": "0.2.0",
+    "version": "0.3.1",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "moderate",
@@ -5208,14 +5208,14 @@
         "manual"
       ],
       "connectivity": "local",
-      "offline_support": "full"
+      "offline_support": "partial"
     },
-    "image": "ghcr.io/piphi-io/piphi-network-reolink:0.2.0",
+    "image": "ghcr.io/piphi-io/piphi-network-reolink:0.3.1",
     "onboarding": {
       "mode": "manual"
     },
-    "image_digest": "sha256:ff5e2dcdfe1742f4590e97a984c8a83dfd99b969fb5a469acbcb8add34e66240",
-    "ref": "v0.2.0"
+    "image_digest": "sha256:eedd6d2a1c06554723457fd734d729c827c883f9957e8d57552931e7241c4603",
+    "ref": "v0.3.1"
   },
   {
     "id": "piphi-network-sonoff-lan",
