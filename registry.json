@@ -648,7 +648,7 @@
   {
     "id": "lg-thinq-connect-api",
     "name": "LG ThinQ Connect",
-    "version": "0.1.15",
+    "version": "0.1.16",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "moderate",
@@ -726,13 +726,13 @@
       "windows",
       "macos"
     ],
-    "image": "piphinetwork/lg-thinq-connect:0.1.15",
-    "ref": "v0.1.15",
+    "image": "ghcr.io/piphi-io/lg-thinq-connect:0.1.16",
+    "ref": "apps/lg-thinq-connect-api/v0.1.16",
     "icon_url": "https://raw.githubusercontent.com/PiPhi-io/piphi-nework-registry/main/icons/lg-thinq.svg",
     "owner": "PiPhi-io",
-    "repo_name": "piphi-network-thinqconnect",
-    "repo_url": "https://github.com/PiPhi-io/piphi-network-thinqconnect",
-    "manifest_path": "src/manifest.json",
+    "repo_name": "piphi-apps",
+    "repo_url": "https://github.com/PiPhi-io/piphi-apps",
+    "manifest_path": "apps/integrations/piphi-network-thinqconnect/src/manifest.json",
     "tags": [
       "lg",
       "thinq",
@@ -749,7 +749,8 @@
     },
     "onboarding": {
       "mode": "account"
-    }
+    },
+    "image_digest": "sha256:38f88fa1d71e3a75463dd9bcc793ccd36ed03c53eb753f1312568cbc50b18a3c"
   },
   {
     "id": "piphi-network-433mhz",
