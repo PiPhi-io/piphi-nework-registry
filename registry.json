@@ -2774,9 +2774,9 @@
           ]
         }
       ],
-    "documentation_url": "https://github.com/PiPhi-io/piphi-apps/tree/apps/piphi-network-pfsense/v0.1.11/apps/integrations/piphi-network-pfsense",
+      "documentation_url": "https://github.com/PiPhi-io/piphi-apps/tree/apps/piphi-network-pfsense/v0.1.11/apps/integrations/piphi-network-pfsense",
       "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
-    "changelog_url": "https://github.com/PiPhi-io/piphi-apps/releases/tag/apps/piphi-network-pfsense/v0.1.11",
+      "changelog_url": "https://github.com/PiPhi-io/piphi-apps/releases/tag/apps/piphi-network-pfsense/v0.1.11",
       "quality_tier": "unrated",
       "governance": {
         "schema_version": 1,
@@ -4006,105 +4006,6 @@
     },
     "ref": "apps/piphi-network-huawei-solar/v0.2.0",
     "image_digest": "sha256:29cddda2ec24d94c47e14a32f32b150ece46a5113bdbccc6d6b4ef99c08a19e7"
-  },
-  {
-    "id": "piphi-network-kia-hyundai-connect",
-    "name": "Kia, Hyundai & Genesis Connect",
-    "version": "0.1.0",
-    "type": "integration",
-    "trust_level": "official",
-    "risk_level": "moderate",
-    "description": "Monitor and control supported connected vehicles through regional owner services.",
-    "rewardable": false,
-    "platforms": [
-      "linux"
-    ],
-    "icon_url": "https://raw.githubusercontent.com/PiPhi-io/piphi-nework-registry/main/icons/placeholder.svg",
-    "owner": "PiPhi-io",
-    "repo_name": "piphi-network-kia-hyundai-connect",
-    "repo_url": "https://github.com/PiPhi-io/piphi-network-kia-hyundai-connect",
-    "manifest_path": "manifest.json",
-    "tags": [
-      "kia",
-      "hyundai",
-      "genesis",
-      "vehicle"
-    ],
-    "runtime_requirements": [
-      "secrets_or_api_tokens"
-    ],
-    "maintainer": {
-      "name": "PiPhi Network",
-      "support_email": "support@piphi.io"
-    },
-    "marketplace": {
-      "metadata_version": 2,
-      "display_name": "Kia, Hyundai & Genesis Connect",
-      "summary": "Monitor and control supported connected vehicles through regional owner services.",
-      "category": "mobility",
-      "regions": [
-        "EU",
-        "NA",
-        "APAC"
-      ],
-      "languages": [
-        "en"
-      ],
-      "publisher": {
-        "name": "PiPhi Network",
-        "website_url": "https://piphi.io",
-        "support_url": "https://github.com/PiPhi-io/piphi-network-kia-hyundai-connect/issues",
-        "security_contact": "support@piphi.io"
-      },
-      "access": [
-        {
-          "id": "credentials",
-          "label": "Account or device credentials",
-          "reason": "Authenticates only to the configured vendor account, service, or local device and keeps credentials out of state and diagnostics.",
-          "required": true
-        }
-      ],
-      "compatibility": [
-        {
-          "brand": "Kia, Hyundai, and Genesis",
-          "model": "Vehicles supported by configured regional connected-services accounts"
-        }
-      ],
-      "documentation_url": "https://github.com/PiPhi-io/piphi-network-kia-hyundai-connect",
-      "support_url": "https://github.com/PiPhi-io/piphi-network-kia-hyundai-connect/issues",
-      "changelog_url": "https://github.com/PiPhi-io/piphi-network-kia-hyundai-connect/releases",
-      "quality_tier": "unrated",
-      "governance": {
-        "schema_version": 1,
-        "publication_status": "draft",
-        "rollout_percent": 0,
-        "lifecycle_status": "active",
-        "qualification": {
-          "status": "unverified"
-        }
-      },
-      "device_types": [
-        "vehicle",
-        "electric vehicle",
-        "plug-in hybrid"
-      ],
-      "protocols": [
-        "Kia Connect",
-        "Hyundai Bluelink",
-        "Genesis Connected Services",
-        "HTTPS"
-      ],
-      "discovery_methods": [
-        "account and vehicle discovery"
-      ],
-      "connectivity": "cloud",
-      "offline_support": "none",
-      "privacy_url": "https://github.com/PiPhi-io/piphi-network-kia-hyundai-connect/blob/main/docs/privacy.md"
-    },
-    "image": "docker.io/piphinetwork/piphi-network-kia-hyundai-connect:0.1.0",
-    "onboarding": {
-      "mode": "account"
-    }
   },
   {
     "id": "piphi-network-knx",
