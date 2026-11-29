@@ -3610,7 +3610,7 @@
   {
     "id": "piphi-network-bermuda-presence",
     "name": "Bermuda presence",
-    "version": "0.2.1",
+    "version": "0.2.3",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "moderate",
@@ -3653,7 +3653,7 @@
       "publisher": {
         "name": "PiPhi Network",
         "website_url": "https://piphi.io",
-        "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
+        "support_url": "https://github.com/PiPhi-io/piphi-network-bermuda-presence/issues",
         "security_contact": "support@piphi.io"
       },
       "access": [
@@ -3670,9 +3670,9 @@
           "model": "Supported BLE beacons and personal devices"
         }
       ],
-      "documentation_url": "https://github.com/PiPhi-io/piphi-apps/tree/apps/piphi-network-bermuda-presence/v0.2.1/apps/integrations/piphi-network-bermuda-presence",
-      "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
-      "changelog_url": "https://github.com/PiPhi-io/piphi-apps/releases/tag/apps/piphi-network-bermuda-presence/v0.2.1",
+      "documentation_url": "https://github.com/PiPhi-io/piphi-network-bermuda-presence",
+      "support_url": "https://github.com/PiPhi-io/piphi-network-bermuda-presence/issues",
+      "changelog_url": "https://github.com/PiPhi-io/piphi-network-bermuda-presence/releases",
       "quality_tier": "bronze",
       "governance": {
         "schema_version": 1,
@@ -3696,9 +3696,9 @@
       "connectivity": "local",
       "offline_support": "partial"
     },
-    "image": "ghcr.io/piphi-io/piphi-network-bermuda-presence:0.2.1",
-    "image_digest": "sha256:844bb88f9019d4acbf71c11c85fc8c7fe644a727f1270ac19b4cf2a2bcf8d147",
-    "ref": "apps/piphi-network-bermuda-presence/v0.2.1",
+    "image": "ghcr.io/piphi-io/piphi-network-bermuda-presence:0.2.3",
+    "image_digest": "sha256:9c1943df1206df5ffefe8a07c0bec9802366eb4d08413be4bac65a62994b39dc",
+    "ref": "apps/piphi-network-bermuda-presence/v0.2.3",
     "onboarding": {
       "mode": "manual"
     }
