@@ -4219,7 +4219,7 @@
   {
     "id": "piphi-network-knx",
     "name": "KNX",
-    "version": "0.2.4",
+    "version": "0.2.5",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "high",
@@ -4307,12 +4307,12 @@
       "connectivity": "local",
       "offline_support": "none"
     },
-    "image": "ghcr.io/piphi-io/piphi-network-knx:0.2.4",
+    "image": "ghcr.io/piphi-io/piphi-network-knx:0.2.5",
     "onboarding": {
       "mode": "manual"
     },
-    "image_digest": "sha256:efd3b42fb6e87ffb2136e63ed6473a2e58f8a71ee0becb4aa7e9f82b03ba1a06",
-    "ref": "apps/piphi-network-knx/v0.2.4"
+    "image_digest": "sha256:a2cfc28f1e2e6cae537d8bf565eb71b7bf17f94de475bb1685b53ae14916839e",
+    "ref": "apps/piphi-network-knx/v0.2.5"
   },
   {
     "id": "piphi-network-llm-vision",
