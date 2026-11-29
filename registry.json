@@ -6738,7 +6738,7 @@
   {
     "id": "piphi-network-nut",
     "name": "Network UPS Tools",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "moderate",
@@ -6750,7 +6750,7 @@
     "owner": "PiPhi-io",
     "repo_name": "piphi-apps",
     "repo_url": "https://github.com/PiPhi-io/piphi-apps",
-    "ref": "apps/piphi-network-nut/v0.1.1",
+    "ref": "apps/piphi-network-nut/v0.1.2",
     "manifest_path": "apps/integrations/piphi-network-nut/manifest.json",
     "runtime_requirements": [
       "local_network_access",
@@ -6841,8 +6841,8 @@
       "port_binding": "core_allocated",
       "port_env": "PORT"
     },
-    "image": "ghcr.io/piphi-io/piphi-network-nut:0.1.1",
-    "image_digest": "sha256:a891bd2eb5306fd6082375d8865c68db1ccc04da9845c0d4cf9e8f07a13ae688"
+    "image": "ghcr.io/piphi-io/piphi-network-nut:0.1.2",
+    "image_digest": "sha256:5cb427ea4b1234170ac55b6ae1c81da3eea759f99cb054c3236c6045f902760d"
   },
   {
     "id": "piphi-network-met-no",
