@@ -1549,7 +1549,7 @@
   {
     "id": "aqara-open-api",
     "name": "Aqara (Open API)",
-    "version": "0.1.4",
+    "version": "0.2.0",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "moderate",
@@ -1635,7 +1635,7 @@
       "windows",
       "macos"
     ],
-    "image": "ghcr.io/piphi-io/aqara-open-api:0.1.4",
+    "image": "ghcr.io/piphi-io/aqara-open-api:0.2.0",
     "icon_url": "https://raw.githubusercontent.com/PiPhi-io/piphi-nework-registry/main/icons/placeholder.svg",
     "owner": "PiPhi-io",
     "repo_name": "piphi-apps",
@@ -1655,11 +1655,11 @@
       "website": "https://piphi.io",
       "support_email": "support@piphi.io"
     },
-    "ref": "apps/aqara-open-api/v0.1.4",
+    "ref": "apps/aqara-open-api/v0.2.0",
     "onboarding": {
       "mode": "account"
     },
-    "image_digest": "sha256:5722722465dc5430212ae78e34e1276c78204b0040d64d7149f9f7a16b05f58c"
+    "image_digest": "sha256:5282703e27d7a15de98175e0f807fdbabcecf228c676bf4480fae1aadb24b238"
   },
   {
     "id": "piphi-network-tesla-ev",
