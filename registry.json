@@ -6843,5 +6843,102 @@
     },
     "image": "ghcr.io/piphi-io/piphi-network-nut:0.1.1",
     "image_digest": "sha256:a891bd2eb5306fd6082375d8865c68db1ccc04da9845c0d4cf9e8f07a13ae688"
+  },
+  {
+    "id": "piphi-network-met-no",
+    "name": "MET Norway Locationforecast",
+    "version": "0.1.0",
+    "type": "integration",
+    "trust_level": "official",
+    "risk_level": "moderate",
+    "description": "Current conditions and hourly/daily forecasts for one configured location from MET Norway Locationforecast.",
+    "rewardable": false,
+    "platforms": [
+      "linux"
+    ],
+    "owner": "PiPhi-io",
+    "repo_name": "piphi-apps",
+    "repo_url": "https://github.com/PiPhi-io/piphi-apps",
+    "ref": "apps/piphi-network-met-no/v0.1.0",
+    "manifest_path": "apps/integrations/piphi-network-met-no/manifest.json",
+    "runtime_requirements": [
+      "internet_access",
+      "persistent_app_data"
+    ],
+    "maintainer": {
+      "name": "PiPhi Integrations Team",
+      "website": "https://github.com/PiPhi-io"
+    },
+    "marketplace": {
+      "metadata_version": 2,
+      "brand_domain": "met.no",
+      "display_name": "MET Norway Weather",
+      "summary": "Current conditions and forecasts for one configured location.",
+      "category": "weather",
+      "device_types": [
+        "weather_service"
+      ],
+      "protocols": [
+        "met_no_locationforecast_v2"
+      ],
+      "regions": [
+        "WW"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_methods": [
+        "direct"
+      ],
+      "connectivity": "cloud",
+      "offline_support": "partial",
+      "publisher": {
+        "name": "PiPhi Integrations Team",
+        "website_url": "https://github.com/PiPhi-io",
+        "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
+        "security_contact": "support@piphi.io"
+      },
+      "access": [
+        {
+          "id": "external_cloud",
+          "label": "MET Norway cloud access",
+          "reason": "Reads Locationforecast data for the explicitly configured coordinates.",
+          "required": true
+        }
+      ],
+      "compatibility": [
+        {
+          "brand": "MET Norway",
+          "model": "Locationforecast 2.0 complete",
+          "regions": [
+            "WW"
+          ]
+        }
+      ],
+      "documentation_url": "https://github.com/PiPhi-io/piphi-apps/tree/main/apps/integrations/piphi-network-met-no",
+      "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
+      "changelog_url": "https://github.com/PiPhi-io/piphi-apps/releases",
+      "privacy_url": "https://github.com/PiPhi-io/piphi-apps/blob/main/apps/integrations/piphi-network-met-no/docs/privacy.md",
+      "quality_tier": "unrated",
+      "governance": {
+        "schema_version": 1,
+        "publication_status": "draft",
+        "rollout_percent": 0,
+        "lifecycle_status": "active",
+        "qualification": {
+          "status": "unverified"
+        }
+      }
+    },
+    "onboarding": {
+      "mode": "manual"
+    },
+    "runtime_contract": {
+      "version": 1,
+      "port_binding": "core_allocated",
+      "port_env": "PORT"
+    },
+    "image": "ghcr.io/piphi-io/piphi-network-met-no:0.1.0",
+    "image_digest": "sha256:5e55303210a4881ef16942937395cc51fe9c4c8eeb8cee0aac3b85ae1e19fc3d"
   }
 ]
