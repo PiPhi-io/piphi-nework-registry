@@ -123,7 +123,7 @@ class ProposeRegistryEntryTests(unittest.TestCase):
                 "protocols": ["other"],
                 "discovery_methods": ["manual"],
                 "connectivity": "local",
-                "offline_support": "full",
+                "offline_support": "stale_last_good",
             },
         }
         digest = "sha256:" + "b" * 64
@@ -136,6 +136,8 @@ class ProposeRegistryEntryTests(unittest.TestCase):
         )
         self.assertEqual(entry["ref"], "apps/example-integration/v1.2.3")
         self.assertEqual(entry["image_digest"], digest)
+        self.assertEqual(entry["marketplace"]["offline_support"], "partial")
+        self.assertEqual(source["marketplace"]["offline_support"], "stale_last_good")
 
     def test_integration_entry_infers_sidecar_from_service_onboarding(self) -> None:
         source = {
