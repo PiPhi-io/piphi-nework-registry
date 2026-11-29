@@ -188,7 +188,17 @@ def integration_entry(
     require_release_ref(ref, registry_id=registry_id, version=version)
     if image_digest and not SHA256.fullmatch(image_digest):
         raise ValueError("Image digest must be sha256:<64 lowercase hex characters>.")
-    marketplace = source.get("marketplace")
+    source_marketplace = source.get("marketplace")
+    marketplace = (
+        dict(source_marketplace)
+        if isinstance(source_marketplace, dict)
+        else source_marketplace
+    )
+    if (
+        isinstance(marketplace, dict)
+        and marketplace.get("offline_support") == "stale_last_good"
+    ):
+        marketplace["offline_support"] = "partial"
     errors = validate_marketplace_v2(marketplace, entry_type="integration")
     if errors:
         raise ValueError("Integration marketplace metadata is invalid: " + "; ".join(errors))
