@@ -6944,7 +6944,7 @@
   {
     "id": "piphi-network-ipp",
     "name": "IPP Printers",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "low",
@@ -6956,7 +6956,7 @@
     "owner": "PiPhi-io",
     "repo_name": "piphi-apps",
     "repo_url": "https://github.com/PiPhi-io/piphi-apps",
-    "ref": "apps/piphi-network-ipp/v0.1.0",
+    "ref": "apps/piphi-network-ipp/v0.1.1",
     "manifest_path": "apps/integrations/piphi-network-ipp/manifest.json",
     "runtime_requirements": [],
     "maintainer": {
@@ -7044,8 +7044,8 @@
       "port_binding": "core_allocated",
       "port_env": "PORT"
     },
-    "image": "ghcr.io/piphi-io/piphi-network-ipp:0.1.0",
-    "image_digest": "sha256:ffa60ed89b7877a694c4935e56d71945150b9dfc43e40a4cdd076166ff005b9a"
+    "image": "ghcr.io/piphi-io/piphi-network-ipp:0.1.1",
+    "image_digest": "sha256:a8781c116388a14909dc4260aafdd89c315779c573fb0df26ea77ff5061eb0e9"
   },
   {
     "id": "piphi-network-shelly",
