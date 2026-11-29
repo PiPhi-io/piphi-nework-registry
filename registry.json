@@ -5636,11 +5636,11 @@
   {
     "id": "piphi-network-waste-collection",
     "name": "Waste collection",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "type": "integration",
     "trust_level": "official",
-    "risk_level": "moderate",
-    "description": "Track upcoming household waste and recycling collections from configured providers.",
+    "risk_level": "low",
+    "description": "Track provider-independent waste schedules entered and maintained by the homeowner.",
     "rewardable": false,
     "platforms": [
       "linux"
@@ -5654,19 +5654,18 @@
       "waste",
       "recycling",
       "schedule",
-      "cloud"
+      "manual"
     ],
-    "runtime_requirements": [
-      "secrets_or_api_tokens"
-    ],
+    "runtime_requirements": [],
     "maintainer": {
       "name": "PiPhi Network",
-      "support_email": "support@piphi.io"
+      "support_email": "support@piphi.io",
+      "website": "https://piphi.io"
     },
     "marketplace": {
       "metadata_version": 2,
       "display_name": "Waste collection",
-      "summary": "Track upcoming household waste and recycling collections from configured providers.",
+      "summary": "Track recurring and one-off waste dates that you enter and maintain yourself.",
       "category": "other",
       "regions": [
         "WW"
@@ -5680,18 +5679,12 @@
         "support_url": "https://github.com/PiPhi-io/piphi-network-waste-collection/issues",
         "security_contact": "support@piphi.io"
       },
-      "access": [
-        {
-          "id": "credentials",
-          "label": "Account or device credentials",
-          "reason": "Authenticates only to the configured vendor account, service, or local device and keeps credentials out of state and diagnostics.",
-          "required": true
-        }
-      ],
+      "access_declared": true,
+      "access": [],
       "compatibility": [
         {
-          "brand": "Multi-provider",
-          "model": "Supported municipal and waste-service schedule sources"
+          "brand": "PiPhi",
+          "model": "User-maintained collection schedule"
         }
       ],
       "documentation_url": "https://github.com/PiPhi-io/piphi-network-waste-collection",
@@ -5711,20 +5704,21 @@
         "waste collection schedule"
       ],
       "protocols": [
-        "configured municipal or provider API",
-        "HTTPS"
+        "manual schedule configuration"
       ],
       "discovery_methods": [
-        "address or provider configuration"
+        "manual configuration"
       ],
-      "connectivity": "cloud",
-      "offline_support": "none",
+      "connectivity": "local",
+      "offline_support": "full",
       "privacy_url": "https://github.com/PiPhi-io/piphi-network-waste-collection/blob/main/docs/privacy.md"
     },
-    "image": "docker.io/piphinetwork/piphi-network-waste-collection:0.1.0",
+    "image": "ghcr.io/piphi-io/piphi-network-waste-collection:0.2.0",
     "onboarding": {
       "mode": "manual"
-    }
+    },
+    "ref": "v0.2.0",
+    "image_digest": "sha256:d885d1f91f81c178c8f28a83187bcbd913c132b6554f21df0f1bd80760d248fd"
   },
   {
     "id": "piphi-network-zwave",
