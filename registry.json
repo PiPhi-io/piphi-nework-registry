@@ -6732,7 +6732,8 @@
       "port_binding": "core_allocated",
       "port_env": "PORT"
     },
-    "image": "ghcr.io/piphi-io/piphi-network-wled:0.1.1"
+    "image": "ghcr.io/piphi-io/piphi-network-wled:0.1.1",
+    "image_digest": "sha256:a42ec28a46a99febca6308499fe16ed0c687040b824e96a4eedd71f3f3004961"
   },
   {
     "id": "piphi-network-nut",
