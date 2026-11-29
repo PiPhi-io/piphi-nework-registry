@@ -7046,5 +7046,110 @@
     },
     "image": "ghcr.io/piphi-io/piphi-network-ipp:0.1.0",
     "image_digest": "sha256:ffa60ed89b7877a694c4935e56d71945150b9dfc43e40a4cdd076166ff005b9a"
+  },
+  {
+    "id": "piphi-network-shelly",
+    "name": "Shelly Gen2+",
+    "version": "0.1.1",
+    "type": "integration",
+    "trust_level": "official",
+    "risk_level": "low",
+    "description": "Local push monitoring and allowlisted switch control for mains-powered Shelly Gen2, Gen3, and Gen4 devices.",
+    "rewardable": false,
+    "platforms": [
+      "linux"
+    ],
+    "owner": "PiPhi-io",
+    "repo_name": "piphi-apps",
+    "repo_url": "https://github.com/PiPhi-io/piphi-apps",
+    "ref": "apps/piphi-network-shelly/v0.1.1",
+    "manifest_path": "apps/integrations/piphi-network-shelly/manifest.json",
+    "runtime_requirements": [],
+    "maintainer": {
+      "name": "PiPhi Network",
+      "website": "https://piphi.io"
+    },
+    "marketplace": {
+      "metadata_version": 2,
+      "display_name": "Shelly Gen2+",
+      "summary": "Monitor and control explicitly allowed local Shelly switches with local push updates.",
+      "category": "energy",
+      "regions": [
+        "WW"
+      ],
+      "languages": [
+        "en"
+      ],
+      "publisher": {
+        "name": "PiPhi Network",
+        "website_url": "https://piphi.io",
+        "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
+        "security_contact": "support@piphi.io"
+      },
+      "access": [
+        {
+          "id": "local_network",
+          "label": "Local network",
+          "reason": "Discovers and communicates with configured Shelly devices on the local network.",
+          "required": true
+        },
+        {
+          "id": "device_password",
+          "label": "Device password",
+          "reason": "Authenticates with devices that have local digest authentication enabled.",
+          "required": false
+        },
+        {
+          "id": "persistent_action_ledger",
+          "label": "Action ledger",
+          "reason": "Prevents an idempotency key from silently repeating after restart.",
+          "required": true
+        }
+      ],
+      "compatibility": [
+        {
+          "brand": "Shelly",
+          "model": "Mains-powered Gen2, Gen3, and Gen4 devices exposing switch, input, PM1, EM1, or EM components"
+        }
+      ],
+      "documentation_url": "https://github.com/PiPhi-io/piphi-apps/tree/main/apps/integrations/piphi-network-shelly",
+      "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
+      "changelog_url": "https://github.com/PiPhi-io/piphi-apps/releases",
+      "quality_tier": "unrated",
+      "governance": {
+        "schema_version": 1,
+        "publication_status": "draft",
+        "rollout_percent": 0,
+        "lifecycle_status": "active",
+        "qualification": {
+          "status": "unverified"
+        }
+      },
+      "device_types": [
+        "switch",
+        "input",
+        "energy meter"
+      ],
+      "protocols": [
+        "Shelly Gen2+ JSON-RPC over HTTP and WebSocket",
+        "mDNS"
+      ],
+      "discovery_methods": [
+        "mDNS",
+        "manual local host"
+      ],
+      "connectivity": "local",
+      "offline_support": "full"
+    },
+    "onboarding": {
+      "mode": "discovery"
+    },
+    "runtime_contract": {
+      "version": 1,
+      "port_binding": "core_allocated",
+      "port_env": "PORT"
+    },
+    "image": "ghcr.io/piphi-io/piphi-network-shelly:0.1.1",
+    "image_digest": "sha256:73fd691d54891f53552df75d73d699b1c017f3f93160be62aba4063845c3059f"
   }
 ]
