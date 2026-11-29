@@ -4825,7 +4825,7 @@
   {
     "id": "piphi-network-octopus-energy",
     "name": "Octopus Energy",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "low",
@@ -4837,9 +4837,11 @@
     "owner": "PiPhi-io",
     "repo_name": "piphi-apps",
     "repo_url": "https://github.com/PiPhi-io/piphi-apps",
-    "ref": "apps/piphi-network-octopus-energy/v0.1.1",
+    "ref": "apps/piphi-network-octopus-energy/v0.2.0",
     "manifest_path": "apps/integrations/piphi-network-octopus-energy/manifest.json",
-    "runtime_requirements": [],
+    "runtime_requirements": [
+      "persistent_state"
+    ],
     "maintainer": {
       "name": "PiPhi Network",
       "website": "https://piphi.io",
@@ -4898,10 +4900,10 @@
       "privacy_url": "https://github.com/PiPhi-io/piphi-network-octopus-energy/blob/main/docs/privacy.md"
     },
     "onboarding": {
-      "mode": "account"
+      "mode": "manual"
     },
-    "image": "ghcr.io/piphi-io/piphi-network-octopus-energy:0.1.1",
-    "image_digest": "sha256:812caef02da313de9a5126e6a44e96eaedbaf247c1a3f35bde6da237832f043d",
+    "image": "ghcr.io/piphi-io/piphi-network-octopus-energy:0.2.0",
+    "image_digest": "sha256:52422e330616c7ccbc1d10f21e406d54bbc31f9ebd18ff5d70eb78e9b27b16fe",
     "icon_url": "https://raw.githubusercontent.com/PiPhi-io/piphi-nework-registry/main/icons/placeholder.svg",
     "tags": [
       "octopus-energy",
