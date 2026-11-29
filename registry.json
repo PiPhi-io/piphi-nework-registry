@@ -6635,7 +6635,7 @@
   {
     "id": "piphi-network-wled",
     "name": "WLED",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "type": "integration",
     "trust_level": "official",
     "risk_level": "moderate",
@@ -6647,7 +6647,7 @@
     "owner": "PiPhi-io",
     "repo_name": "piphi-apps",
     "repo_url": "https://github.com/PiPhi-io/piphi-apps",
-    "ref": "apps/piphi-network-wled/v0.1.0",
+    "ref": "apps/piphi-network-wled/v0.1.1",
     "manifest_path": "apps/integrations/piphi-network-wled/manifest.json",
     "runtime_requirements": [
       "local_network",
@@ -6732,8 +6732,7 @@
       "port_binding": "core_allocated",
       "port_env": "PORT"
     },
-    "image": "ghcr.io/piphi-io/piphi-network-wled:0.1.0",
-    "image_digest": "sha256:081fd98cc56fe38473433826ad16a177e859d48936a77b14c7de75c81485b17a"
+    "image": "ghcr.io/piphi-io/piphi-network-wled:0.1.1"
   },
   {
     "id": "piphi-network-nut",
