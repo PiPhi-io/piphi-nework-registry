@@ -6631,5 +6631,108 @@
     },
     "image": "ghcr.io/piphi-io/piphi-network-matter-integration:0.1.3",
     "image_digest": "sha256:451a5cb71811200ed562559ff45b3d744206df590ddfd50507f9d9e3c0b1703e"
+  },
+  {
+    "id": "piphi-network-wled",
+    "name": "WLED",
+    "version": "0.1.0",
+    "type": "integration",
+    "trust_level": "official",
+    "risk_level": "moderate",
+    "description": "Local control and monitoring for WLED 0.14+ lights and their existing segments.",
+    "rewardable": false,
+    "platforms": [
+      "linux"
+    ],
+    "owner": "PiPhi-io",
+    "repo_name": "piphi-apps",
+    "repo_url": "https://github.com/PiPhi-io/piphi-apps",
+    "ref": "apps/piphi-network-wled/v0.1.0",
+    "manifest_path": "apps/integrations/piphi-network-wled/manifest.json",
+    "runtime_requirements": [
+      "local_network",
+      "persistent_state"
+    ],
+    "maintainer": {
+      "name": "PiPhi Network",
+      "website": "https://piphi.io"
+    },
+    "marketplace": {
+      "metadata_version": 2,
+      "display_name": "WLED",
+      "summary": "Control WLED lights and their existing segments on the local network.",
+      "category": "lighting",
+      "regions": [
+        "WW"
+      ],
+      "languages": [
+        "en"
+      ],
+      "publisher": {
+        "name": "PiPhi Network",
+        "website_url": "https://piphi.io",
+        "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
+        "security_contact": "support@piphi.io"
+      },
+      "access_declared": true,
+      "access": [
+        {
+          "id": "local_network",
+          "label": "Local network access",
+          "reason": "Discovers and controls configured WLED devices over local HTTP and WebSocket connections.",
+          "required": true
+        },
+        {
+          "id": "persistent_storage",
+          "label": "Private runtime state storage",
+          "reason": "Stores stable MAC identity and the last good normalized state for restart recovery.",
+          "required": true
+        }
+      ],
+      "compatibility": [
+        {
+          "brand": "WLED",
+          "model": "WLED firmware 0.14 and later"
+        }
+      ],
+      "documentation_url": "https://github.com/PiPhi-io/piphi-apps/tree/main/apps/integrations/piphi-network-wled",
+      "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
+      "changelog_url": "https://github.com/PiPhi-io/piphi-apps/releases",
+      "quality_tier": "unrated",
+      "governance": {
+        "schema_version": 1,
+        "publication_status": "draft",
+        "rollout_percent": 0,
+        "lifecycle_status": "active",
+        "qualification": {
+          "status": "unverified"
+        }
+      },
+      "device_types": [
+        "LED light",
+        "LED controller"
+      ],
+      "protocols": [
+        "WLED JSON API",
+        "WLED WebSocket",
+        "mDNS"
+      ],
+      "discovery_methods": [
+        "mDNS",
+        "manual host"
+      ],
+      "connectivity": "local",
+      "offline_support": "partial"
+    },
+    "onboarding": {
+      "mode": "discovery"
+    },
+    "runtime_contract": {
+      "version": 1,
+      "port_binding": "core_allocated",
+      "port_env": "PORT"
+    },
+    "image": "ghcr.io/piphi-io/piphi-network-wled:0.1.0",
+    "image_digest": "sha256:081fd98cc56fe38473433826ad16a177e859d48936a77b14c7de75c81485b17a"
   }
 ]
