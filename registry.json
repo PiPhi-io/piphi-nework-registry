@@ -867,7 +867,7 @@
   {
     "id": "piphi.service.mqtt-broker",
     "name": "MQTT Broker",
-    "version": "0.4.2",
+    "version": "0.5.0",
     "type": "platform_service",
     "deployment_mode": "sidecar",
     "trust_level": "official",
@@ -875,10 +875,11 @@
     "description": "Shared MQTT broker for PiPhi integrations and helpers.",
     "rewardable": false,
     "platforms": [
-      "linux"
+      "linux",
+      "windows"
     ],
-    "image": "ghcr.io/piphi-io/mqtt-broker:0.4.2",
-    "ref": "apps/piphi.service.mqtt-broker/v0.4.2",
+    "image": "ghcr.io/piphi-io/mqtt-broker:0.5.0",
+    "ref": "ca644473b0fd782a12e4125026e678ec4bb1cb22",
     "icon_url": "https://raw.githubusercontent.com/PiPhi-io/piphi-nework-registry/main/icons/mqtt-sidecar.svg",
     "owner": "PiPhi-io",
     "repo_name": "piphi-apps",
@@ -943,14 +944,14 @@
         }
       ],
       "compatibility": [],
-      "documentation_url": "https://github.com/PiPhi-io/piphi-apps/tree/apps/piphi.service.mqtt-broker/v0.4.2/apps/services/piphi-mqtt-broker",
+      "documentation_url": "https://github.com/PiPhi-io/piphi-apps/tree/ca644473b0fd782a12e4125026e678ec4bb1cb22/apps/services/piphi-mqtt-broker",
       "support_url": "https://github.com/PiPhi-io/piphi-apps/issues",
-      "changelog_url": "https://github.com/PiPhi-io/piphi-apps/releases/tag/apps/piphi.service.mqtt-broker/v0.4.2",
+      "changelog_url": "https://github.com/PiPhi-io/piphi-apps/releases/tag/apps/piphi.service.mqtt-broker/v0.5.0",
       "quality_tier": "bronze",
       "governance": {
         "schema_version": 1,
-        "publication_status": "draft",
-        "rollout_percent": 0,
+        "publication_status": "stable",
+        "rollout_percent": 100,
         "lifecycle_status": "active",
         "qualification": {
           "status": "unverified"
@@ -965,7 +966,7 @@
       "port_binding": "core_allocated",
       "port_env": "PORT"
     },
-    "image_digest": "sha256:d3b82ae0ed7042b30c6d5a542d929d4e47b37d2ff9b044e8668090a75b98c61e"
+    "image_digest": "sha256:4efb2d9d57ed9e15e192ee1783e5db76a509607f1d3f60e35d1077cf3797a019"
   },
   {
     "id": "piphi.service.rtl433-bridge",
